@@ -1,0 +1,16 @@
+@charset "utf-8";
+.container header {
+    background-color: #00BABD;
+}
+.container header nav {
+    background-color: #92090B;
+}
+.container #hero {
+    background-image: url(images/%E6%8B%89%E9%BA%B5.jpg);
+}
+.container #about {
+    background-color: #0093FF;
+}
+.container footer .footer_column {
+    background-color: #0C7BFF;
+}
